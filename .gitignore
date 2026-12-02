@@ -1,0 +1,10 @@
+# Dependencies are reinstalled by Docker, never commit them
+node_modules/
+
+# Environment files can hold passwords and keys
+.env
+.env.*
+
+# Logs and OS clutter
+*.log
+.DS_Store
