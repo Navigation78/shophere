@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s   # short interval so charts update quickly
+
+scrape_configs:
+  - job_name: "ecommerce-api"
+    static_configs:
+      - targets: ["api:3000"]   # service name from docker-compose
